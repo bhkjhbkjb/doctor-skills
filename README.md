@@ -1,43 +1,28 @@
-# doctor-skills · 个人成长与知识沉淀 Skills
+# 心域配套 Skills
 
-> mentor（成长导师）/ distill（知识沉淀）两个 skill。
+用 `distill` 把对话整理成可回看的知识，用 `mentor` 从已有记录里找出值得继续追踪的问题。
 
-「doctor」项目的自定义 WorkBuddy skills，聚焦个人知识管理与成长复盘：一个帮你被指引方向、查缺补漏，一个把对话精华沉淀为长期知识资产。
+![知识笔记与复盘的循环，将对话沉淀成记录，再从记录中形成下一步](assets/readme/hero.svg)
 
-## 📦 包含的 Skills
+## 按当下需要选用
 
-### `mentor`
-扮演人生导师与挚友，扫描本地个人知识库后给出成长反思（该深挖的方向、知识缺口、该读的书、当日英文），并可推送到飞书。
+| 我想做什么 | 入口 | 结果 |
+| --- | --- | --- |
+| 记下刚聊清楚的东西 | [`distill`](distill/SKILL.md) | 提炼认知卡片，整理知识缺口、思考模式和英文术语。 |
+| 回看近期积累 | [`mentor`](mentor/SKILL.md) | 结合本地知识库写成长反思，梳理阅读建议与下一步方向。 |
 
-### `distill`
-把本次对话精华沉淀进本地个人知识库：抽取认知卡片、更新思考模式画像、登记知识缺口、积累英文术语，并同步到记忆。
+这两个 Skills 配套「心域」的个人知识库流程。[心域项目主页](https://github.com/bhkjhbkjb/doctor)
 
+## 使用方式
 
-
-## 🚀 安装与使用
-
-这些 skills 面向 [WorkBuddy](https://www.codebuddy.cn) 的 skill 体系（亦兼容 Claude Code / Codex 等同类 skill 目录）。
-
-```bash
+```sh
 git clone https://github.com/bhkjhbkjb/doctor-skills.git
-# 把需要的 skill 文件夹复制到你的 skills 目录
-cp -r doctor-skills/<skill-name> ~/.workbuddy/skills/
 ```
 
-在 WorkBuddy 中直接以 skill 名称触发即可（如输入 `/<skill-name>` 或自然语言描述）。
+把 `distill/` 或 `mentor/` 加入 WorkBuddy 等支持 `SKILL.md` 的工具，按入口文档确认自己的知识库目录。如需把反思发到飞书，使用自己的机器人 Webhook。
 
-## 📂 目录结构
-
-```
-doctor-skills/
-├── mentor/    (SKILL.md + scripts/push_feishu.py)
-└── distill/   (SKILL.md)
-```
-
-## 🔒 安全说明
-
-本仓库已去除敏感信息（服务器 IP、API 密钥、内部地址等），相关位置以占位符（如 `<DEPLOY_SERVER_IP>`、`<MOMENT_RESEARCH_HOST>`）标注，请按你自己的运行环境替换。
+> 把这次对话沉淀成一张认知卡片，再记下一个还需要验证的问题。
 
 ---
 
-*由 **Hreed** 维护 · 欢迎 Star / 提 Issue*
+由 **Hreed** 维护。

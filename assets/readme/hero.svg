@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title description">
+  <title id="title">心域配套 Skills</title>
+  <desc id="description">沉淀和复盘的双页图，连接认知卡片与后续行动。</desc>
+  <rect x="0" y="0" width="1200" height="390" rx="18" fill="#F4EDE1" stroke="none" stroke-width="2"/>
+  <path d="M53 43H1147M53 344H1147" fill="none" stroke="#BBAB92" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="60" y="134" fill="#462822" font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" font-size="70" font-weight="700" text-anchor="start" >心域配套</text>
+  <text x="57" y="243" fill="#7C2D3A" font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" font-size="83" font-weight="700" text-anchor="start" >知识沉淀</text>
+  <text x="61" y="299" fill="#655342" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="31" font-weight="500" text-anchor="start" >把记录变成下一次复盘的材料</text>
+  <rect x="665" y="91" width="211" height="199" rx="12" fill="#FBF7EF" stroke="#BBA990" stroke-width="2"/>
+  <rect x="917" y="91" width="211" height="199" rx="12" fill="#FBF7EF" stroke="#BBA990" stroke-width="2"/>
+  <path d="M692 186H850M692 213H814M692 239H831M942 186H1101M942 213H1065M942 239H1088" fill="none" stroke="#D4C1A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="771" y="153" fill="#7C2D3A" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="39" font-weight="700" text-anchor="middle" >沉淀</text>
+  <text x="1023" y="153" fill="#2F5D50" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="39" font-weight="700" text-anchor="middle" >复盘</text>
+  <path d="M879 186H913M904 179L913 186L904 193M1023 294V316H771V294M764 301L771 294L778 301" fill="none" stroke="#947450" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
